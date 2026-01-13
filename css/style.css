@@ -1,0 +1,162 @@
+body {
+    margin: 0;
+    font-family: "Sawarabi Mincho", serif;
+    background: linear-gradient(to bottom, #fff6f9, #ffeef3);
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: nowrap;
+    padding: 10px 30px;
+    background-color: #f984B5;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+    position: sticky;
+}
+.osaka-logo img {
+    height: 100px;
+    width: auto; 
+    box-shadow: #a2192b;
+    border-radius: 50%;
+}
+.title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+.subtitle {
+    flex: 2;
+    text-align: left;
+    font-size: 1rem;
+    color: #a2192b;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+h1 {
+    color: #b73b5a;
+    font-size: 30px;
+    margin-top: 50px;
+}
+.top-nav {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.top-nav a {
+    text-decoration:none;
+    font-family: "Noto Sans JP", sans-serif;
+    color: #fbd695;
+    padding: 0%;
+    font-weight: bold;
+}
+
+.top-nav a:hover {
+    color: #a2192b;
+    transform: scale(1.05);
+    text-decoration: underline;
+}
+footer { 
+  color: #999;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 0.9em;
+}
+/* 樱花背景动画 */
+.sakura {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            overflow: hidden;
+            z-index: -1;
+}
+.petal {
+            position: absolute;
+            top: -10px;
+            background: #ffcce0;
+            border-radius: 50%;
+            opacity: 0.8;
+            animation: fall 10s linear infinite;
+}
+
+@keyframes fall {
+    0% {
+        transform: translateY(0) rotate(0deg);
+    }
+    100% {
+        transform: translateY(110vh) rotate(360deg);
+     }
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+.card {
+    background: #fbd695;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+.card img {
+    width: 70%;
+    height: 30dvi;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.card ul {
+ 
+  width: 20%; 
+  margin-left: auto;
+  margin-right: auto;
+}
+/* 图片横向一排 */
+.img-row {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap; /* 手机自动换行 */
+}
+
+.img-row img {
+    width: 250px;
+    height: auto;
+    border-radius: 8px;
+}
+#back-btn{
+    display:inline-block;
+    margin-bottom: 20px;
+    text-decoration: none;
+}
+.scroll-top {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 100;
+    transition: transform 0.2s;
+}
+
+.scroll-top:hover {
+    transform: scale(1.1);
+}

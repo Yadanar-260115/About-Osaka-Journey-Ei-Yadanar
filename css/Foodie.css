@@ -1,0 +1,159 @@
+/*body {
+    margin: 0;
+    padding: 20px;
+    font-family: "Sawarabi Mincho", serif;
+    background: white;
+}*/
+
+
+body {
+  margin: 0;
+  font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+  background-color: #ffffff;
+  color: #333;
+}
+.osaka-logo img {
+    height: 100px;
+    width: auto; 
+    box-shadow: #a2192b;
+    border-radius: 50%;
+}
+
+.subtitle {
+    flex: 2;
+    text-align: left;
+    font-size: 1rem;
+    color: #a2192b;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+}
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: nowrap;
+    padding: 10px 30px;
+    background-color: #f984B5;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+    position: sticky;
+}
+
+.top-nav {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.top-nav a {
+    text-decoration:none;
+    font-family: "Noto Sans JP", sans-serif;
+    color: #fbd695;
+    padding: 0%;
+    font-weight: bold;
+}
+
+.top-nav a:hover {
+    color: #a2192b;
+    transform: scale(1.05);
+    text-decoration: underline;
+}
+
+.title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+h1 { 
+    text-align: center;
+  color: #a2192b;
+  font-style: oblique;
+  font-size: xx-large;
+   margin-top: 30px;
+}
+
+#search {
+    width: 50%;
+    padding: 15px;
+    font-size: 18px;
+    margin-bottom: 20px;
+    border-radius: 41px;
+    border: 2px solid #ccc;
+    text-align: center;
+   
+}
+
+
+/* 卡片布局 */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    margin: auto;
+    gap: 20px;
+
+}
+
+/* 卡片设计 */
+.card {
+    background:  #fbd695;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(204, 10, 133, 0.1);
+    text-align: center;
+    padding: 10px;
+    border: 1px solid #ddd;
+    transition: transform .25s ease;
+    text-decoration: dotted;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+
+.card p {
+    margin: 0 12px 16px;
+    color: #444;
+    font-size: 14px;
+}
+
+.card h2 {
+    margin: 12px;
+    font-size: 20px;
+}
+
+footer {
+  color: #999;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 0.9em;
+}
+.scroll-top {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 100;
+    transition: transform 0.2s;
+}
+
+.scroll-top:hover {
+    transform: scale(1.1);
+}
+
+
+a { text-decoration: none; color: #333; font-size: 18px; }
+   

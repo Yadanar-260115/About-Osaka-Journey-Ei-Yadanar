@@ -1,0 +1,174 @@
+body {
+  margin: 0;
+  font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+  background-color: #ffffff;
+  color: #333;
+}
+
+/* LOGO */
+.osaka-logo img {
+  height: 100px;
+  width: auto;
+  border-radius: 50%;
+}
+
+/* Header */
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 30px;
+  background-color: #f984B5;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.subtitle {
+  flex: 2;
+  text-align: left;
+  font-size: 1rem;
+  color: #a2192b;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+/* Nav */
+.top-nav {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.top-nav a {
+  text-decoration: none;
+  color: #fbd695;
+  font-weight: bold;
+}
+
+.top-nav a:hover {
+  color: #a2192b;
+  transform: scale(1.05);
+  text-decoration: underline;
+}
+
+/* Title */
+h1 {
+  text-align: center;
+  margin: 30px 0;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+/* Cards */
+.card-container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px,1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  cursor: pointer;
+  transition: .2s;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-title {
+  padding: 12px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.card-desc {
+  padding: 0 12px 15px;
+  font-size: 14px;
+  color: #555;
+}
+
+/* Footer */
+footer {
+  color: #999;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 0.9em;
+}
+
+/* Modal */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  z-index: 100;
+}
+
+.modal-content {
+  background: white;
+  width: 90%;
+  max-width: 600px;
+  margin: 80px auto;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.close {
+  float: right;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+/* Slider */
+.slider {
+  position: relative;
+  width: 100%;
+  height: 280px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.slide {
+  width: 100%;
+  height: 350px;
+  object-fit: contain;
+  display: none;
+}
+
+.slide.active {
+  display: block;
+}
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 40px;
+  cursor: pointer;
+  color: white;
+  padding: 6px 12px;
+  background: rgba(0,0,0,0.3);
+  border-radius: 4px;
+}
+
+.arrow.left { left: 10px; }
+.arrow.right { right: 10px; }

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+    <link rel="stylesheet" href="gallery.css">
+</head>
+<body>
+
+<h1 class="title">Gallery</h1>
+
+<div class="gallery">
+
+    <!-- 照片 -->
+    <div class="item">
+        <img src="https://source.unsplash.com/random/400x300?nature" 
+             alt="photo" onclick="openModal(this.src)">
+    </div>
+
+    <div class="item">
+        <img src="https://source.unsplash.com/random/400x301?city" 
+             alt="photo" onclick="openModal(this.src)">
+    </div>
+
+    <!-- 视频（缩略图） -->
+    <div class="item">
+        <video src="sample1.mp4" controls onclick="openVideo('sample1.mp4')"></video>
+    </div>
+
+    <div class="item">
+        <video src="sample2.mp4" controls onclick="openVideo('sample2.mp4')"></video>
+    </div>
+
+</div>
+
+<!--  Modal(照片) -->
+<div id="imgModal" class="modal" onclick="closeModal()">
+    <img id="modalImg">
+</div>
+
+<!-- Modal(视频) -->
+<div id="videoModal" class="modal" onclick="closeModal()">
+    <video id="modalVideo" controls autoplay></video>
+</div>
+
+<script src="gallery.js"></script>
+</body>
+</html>

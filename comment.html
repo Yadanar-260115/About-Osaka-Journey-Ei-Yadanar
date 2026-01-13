@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/comment.css">
+    <title>ご意見</title>
+</head>
+<body>
+    <header>
+  <div class="header-container">
+    
+    <div class="osaka-logo">
+        <a href="project.html">
+      <img src="images/logo-search-grid-2x.png" alt="logo"  ></a >
+    </div>
+    <p class="subtitle">
+            大阪の名物と名所を食べて、訪問して、楽しめて、<br>
+            大阪の旅行時間を始めましょう！
+    </p >
+
+    <nav class="top-nav">
+        <a href="Detail.html">🎇 大阪紹介</a >
+        <a href="Foodie.html">🍜  食文化 と グルメ</a >
+        <a href="Kankouspot.html">🏯  観光スポット</a >
+        <a href="comment.html">💬 ご意見</a >     
+    </nav>
+  </div>
+
+</header>
+<main>
+      <section class="review-form-section">
+      <h1>💬意見を投稿する</h1>
+      <form id="reviewForm">
+        <div>
+          <label for="userName">お名前:</label>
+          <input type="text" id="userName" required>
+        </div>
+        <div>
+          <label for="starRating">評価:</label>
+          <select id="starRating" required>
+            <option value="5">★★★★★</option>
+            <option value="4">★★★★☆</option>
+            <option value="3">★★★☆☆</option>
+            <option value="2">★★☆☆☆</option>
+            <option value="1">★☆☆☆☆</option>
+          </select>
+        </div>
+        <div>
+          <label for="userComment">コメント:</label>
+          <textarea id="userComment" rows="4" required></textarea>
+        </div>
+        <button type="submit">投稿する</button>
+      </form>
+    </section>
+    <h3>💬ご意見</h3>
+    <div id="voiceForEach"></div>
+
+
+    <!-- <form action="" method="post" id="reviewForm">
+        <div class="form-item-wrap">
+          <label for="userName">お名前:</label>
+          <div class="form-item"><input type="text" id="userName" name="userName"></div>
+        </div>
+        <div class="form-item-wrap">
+          <label for="starRating">評価:</label>
+            <div class="form-item">
+                <select id="starRating" required>
+                    <option value="5">★★★★★</option>
+                    <option value="4">★★★★☆</option>
+                    <option value="3">★★★☆☆</option>
+                    <option value="2">★★☆☆☆</option>
+                    <option value="1">★☆☆☆☆</option>
+                </select>   
+            </div>
+        </div>
+        <div class="form-item-wrap">
+          <label for="userComment">コメント:</label>
+          <div class="form-item"><textarea name="userComment" id="userComment" cols="30" rows="5"></textarea>
+          </div>
+        </div>
+        <div class="form-item-wrap"><button id="addItem" type="submit">投稿する</button></div>
+      </form> -->
+ </main>
+<footer>
+    ©  About Osaka Journey by Ei
+</footer> 
+<script src="js/comment.js"></script>  
+</body>
+</html>
