@@ -11,7 +11,7 @@
     <div class="header-container">
 
         <div class="osaka-logo">
-            <a href="project.html ">
+            <a href="project.html">
                 <img src="images/logo-search-grid-2x.png" alt="logo">
             </a >
         </div>
@@ -35,16 +35,35 @@
     <h1>🏯 観光スポット</h1>
 
     <div class="card-container" id="spotList">
-        <!-- JS 自动生成 -->
     </div>
 
     <!-- Modal -->
     <div id="modal" class="modal">
         <div class="modal-content">
             <span class="close" id="closeModal">&times;</span>
+
             <h2 id="modalTitle"></h2>
+
             <div id="modalImgArea"></div>
+
             <p id="modalText"></p >
+
+            <div class="spot-info">
+                <p><strong>📍 アドレス：</strong><span id="modalAddress"></span></p >
+                <p><strong>☎ 電話：</strong><span id="modalTel"></span></p >
+                <p><strong>￥ 料金：</strong><span id="modalFee"></span></p >
+            </div>
+
+            <!-- Google Maps API -->
+            <iframe
+                id="modalMap"
+                width="100%"
+                height="250"
+                style="border:0; margin-top:10px;"
+                loading="lazy"
+                allowfullscreen
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
         </div>
     </div>
 </main>
